@@ -10,6 +10,8 @@ public class LoginTest extends BaseClass {
 
     @Test(priority = 1)
     public void validLogin() {
+    	
+    	System.out.println("Executing Login Test through Poll SCM");
 
         LoginPage login = new LoginPage(driver);
 
