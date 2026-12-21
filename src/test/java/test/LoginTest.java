@@ -12,6 +12,8 @@ public class LoginTest extends BaseClass {
     public void validLogin() {
     	
     	System.out.println("Executing Login Test through Poll SCM");
+    	
+    	System.out.println("Testing Jenkins Pipeline Integration");
 
         LoginPage login = new LoginPage(driver);
 
